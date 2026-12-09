@@ -1,0 +1,57 @@
+{
+  "id": "pentra-emberborn-foundry-vtt",
+  "title": "Pentra: Emberborn",
+  "description": "The Emberborn setting for Pentra: Five-Dice Engine: a clan of cave dwellers before fire was known. Hex-crawl the wilderness with the Wilderness Clock, find and learn fire, then found a settlement and grow it on the Settlement Clock. Requires the Pentra: Five-Dice Engine Core system.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "url": "https://github.com/millerrichd/pentra-emberborn-foundry-vtt",
+  "manifest": "https://raw.githubusercontent.com/millerrichd/pentra-emberborn-foundry-vtt/refs/heads/main/module.json",
+  "download": "https://github.com/millerrichd/pentra-emberborn-foundry-vtt/archive/refs/heads/main.zip",
+  "authors": [
+    {
+      "name": "Richard Miller",
+      "discord": "turtletopgames"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pentra-core-foundry-vtt",
+        "type": "system",
+        "manifest": "https://raw.githubusercontent.com/millerrichd/pentra-core-foundry-vtt/refs/heads/main/system.json",
+        "compatibility": {
+          "minimum": "0.5.3"
+        }
+      }
+    ]
+  },
+  "socket": true,
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "css/emberborn.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    { "name": "armor", "label": "Emberborn Armor", "path": "packs/armor", "type": "Item", "system": "pentra-core-foundry-vtt", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "weapons", "label": "Emberborn Weapons", "path": "packs/weapons", "type": "Item", "system": "pentra-core-foundry-vtt", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "field-kits", "label": "Emberborn Field Kits", "path": "packs/field-kits", "type": "Item", "system": "pentra-core-foundry-vtt", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [
+    {
+      "name": "Pentra Emberborn",
+      "sorting": "m",
+      "packs": ["armor", "weapons", "field-kits"]
+    }
+  ]
+}
