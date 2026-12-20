@@ -62,7 +62,7 @@ Each hero picks the week's work: **Feed the People** (Routine/Stressed/Challengi
 | --- | --- |
 | **Skill restrictions** (p. 2) | Driving, Piloting, Electronics, Hacking, Academics, Science and Streetwise are removed from every sheet. Anything driven on land or flown uses Riding. |
 | **Gear** (p. 3) | Emberborn's gear is the only gear: the core's armor, weapon, field kit, vehicle and vehicle-mod compendiums are hidden from the sidebar while the module is on. Compendiums: Small/Large Game Hide Clothing; Bone Club, Bone Knife, Bone Spear, Flint Axe, Flint Knife, Flint Spear, Stone Hammer; Climbing, Reloading, Performance, Survival, Technical and Trauma Kits. The flint and stone weapons say which tool research they need. |
-| **No powers** | No Drain Die on the sheet, and the core's **Show Drain Die** setting is turned off. |
+| **Power and Drain Die** | Core rules since core 0.6.0 (core rules v0.12): every character has the Power attribute and a Drain Die, even though Emberborn itself has no Power skills or powers. |
 | **Downtime** | No lifestyles, no clinic and no Work a Gig. A Clan panel at the top of the Downtime tab shows the clan and the hero's duty. |
 
 ## Rules interpretations

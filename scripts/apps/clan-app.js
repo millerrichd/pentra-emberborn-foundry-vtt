@@ -42,11 +42,19 @@ export class ClanApp extends HandlebarsApplicationMixin(ApplicationV2) {
       endExpedition: () => Clan.endExpedition(),
       endWeek: () => Clan.endWeek(),
       reset: () => Clan.resetClan(),
-      tab: ClanApp.#onTab
+      // Not "tab": Foundry v14 claims that action name for its own tab groups and never calls ours.
+      clanTab: ClanApp.#onTab
     }
   };
 
-  static PARTS = { body: { template: `modules/${MODULE}/templates/clan.hbs`, scrollable: [".clan-body"] } };
+  /** Open no taller than the screen (less room for the title bar and the hotbar); the body scrolls. */
+  _initializeApplicationOptions(options) {
+    const opts = super._initializeApplicationOptions(options);
+    if (typeof opts.position?.height === "number") opts.position.height = Math.min(opts.position.height, Math.max(window.innerHeight - 100, 300));
+    return opts;
+  }
+
+  static PARTS = { body: { template: `modules/${MODULE}/templates/clan.hbs`, scrollable: [""] } };
 
   /** Which tab is showing: "clock", "projects" or "log". */
   #tab = "clock";

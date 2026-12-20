@@ -61,8 +61,6 @@ Hooks.once("init", () => {
 Hooks.once("ready", async () => {
   if (game.system.id !== SYSTEM) return;
   Clan.registerClanSocket();
-  // No powers in Emberborn, so diseases and talents shouldn't offer the Drain Die.
-  if (game.user.isActiveGM && game.settings.get(SYSTEM, "showDrainDie")) await game.settings.set(SYSTEM, "showDrainDie", false);
   // Setting modules each replace the character sheet (and some the skills), so only one belongs in a world.
   const others = ["pentra-edgeliner-foundry-vtt", "pentra-sentius-foundry-vtt", "pentra-z-world-foundry-vtt"].filter(id => game.modules.get(id)?.active);
   if (game.user.isGM && others.length) {

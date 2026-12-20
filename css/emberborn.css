@@ -1,5 +1,8 @@
 /* Pentra: Emberborn: the Clan window and the Clan panel on the character sheet (colours come from the core). */
-.pentra.emberborn-clan .clan-body { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.25rem; }
+/* The window keeps its size; the clan body scrolls inside it. */
+.pentra.emberborn-clan .window-content { display: flex; flex-direction: column; overflow: hidden; }
+.pentra.emberborn-clan .clan-body { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.25rem; flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+.pentra.emberborn-clan .clan-body > * { flex-shrink: 0; }
 .pentra.emberborn-clan .clan-header { display: flex; align-items: center; gap: 0.5rem; }
 .pentra.emberborn-clan .clan-header h3 { flex: 1 1 0; margin: 0; }
 .pentra.emberborn-clan .clan-day,

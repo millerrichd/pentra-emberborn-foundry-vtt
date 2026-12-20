@@ -20,14 +20,6 @@ export class EmberbornCharacterSheet extends PentraCharacterSheet {
   };
 
   /** @override */
-  async _prepareContext(options) {
-    const context = await super._prepareContext(options);
-    // No powers in Emberborn, so no Drain Die, whatever the world setting says.
-    context.showDrain = false;
-    return context;
-  }
-
-  /** @override */
   _onRender(context, options) {
     super._onRender(context, options);
     this.#addClanPanel();

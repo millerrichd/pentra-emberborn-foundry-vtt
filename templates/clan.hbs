@@ -37,9 +37,9 @@
   </section>
 
   <nav class="clan-tabs">
-    <a class="item {{#if (eq tab 'clock')}}active{{/if}}" data-action="tab" data-tab="clock"><i class="fa-solid fa-sun"></i> {{#if wilderness}}{{localize "EMBERBORN.Tab.Wilderness"}}{{else}}{{localize "EMBERBORN.Tab.Settlement"}}{{/if}}</a>
-    <a class="item {{#if (eq tab 'projects')}}active{{/if}}" data-action="tab" data-tab="projects"><i class="fa-solid fa-hammer"></i> {{localize "EMBERBORN.Tab.Projects"}}</a>
-    <a class="item {{#if (eq tab 'log')}}active{{/if}}" data-action="tab" data-tab="log"><i class="fa-solid fa-scroll"></i> {{localize "EMBERBORN.Tab.Log"}}</a>
+    <a class="item {{#if (eq tab 'clock')}}active{{/if}}" data-action="clanTab" data-tab="clock"><i class="fa-solid fa-sun"></i> {{#if wilderness}}{{localize "EMBERBORN.Tab.Wilderness"}}{{else}}{{localize "EMBERBORN.Tab.Settlement"}}{{/if}}</a>
+    <a class="item {{#if (eq tab 'projects')}}active{{/if}}" data-action="clanTab" data-tab="projects"><i class="fa-solid fa-hammer"></i> {{localize "EMBERBORN.Tab.Projects"}}</a>
+    <a class="item {{#if (eq tab 'log')}}active{{/if}}" data-action="clanTab" data-tab="log"><i class="fa-solid fa-scroll"></i> {{localize "EMBERBORN.Tab.Log"}}</a>
   </nav>
 
   {{#if (eq tab "clock")}}

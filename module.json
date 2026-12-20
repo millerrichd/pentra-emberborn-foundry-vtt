@@ -2,7 +2,7 @@
   "id": "pentra-emberborn-foundry-vtt",
   "title": "Pentra: Emberborn",
   "description": "The Emberborn setting for Pentra: Five-Dice Engine: a clan of cave dwellers before fire was known. Hex-crawl the wilderness with the Wilderness Clock, find and learn fire, then found a settlement and grow it on the Settlement Clock. Requires the Pentra: Five-Dice Engine Core system.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -23,7 +23,7 @@
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/millerrichd/pentra-core-foundry-vtt/refs/heads/main/system.json",
         "compatibility": {
-          "minimum": "0.5.3"
+          "minimum": "0.6.0"
         }
       }
     ]
